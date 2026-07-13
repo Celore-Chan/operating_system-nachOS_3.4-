@@ -26,6 +26,7 @@ NachOS（Not Another Completely Heuristic Operating System）是加州大学伯�
 - **文件读写**：通过 `Read()` / `Write()` 系统调用支持顺序读写，维护当前文件指针。
 - **文件删除**：实现 `Remove()` 接口，回收磁盘块和 inode。
 - **文件管理**：维护目录结构（简单单层或两级目录），支持列出目录内容。
+- **内存映射**：维护bitmap位示图，维护文件分布结构。
 
 ### 4. 用户程序与系统调用 (User Program & System Call)
 - **用户程序加载**：使用 `AddrSpace` 类将可执行文件（NOFF 格式）载入内存，建立页表。
@@ -84,13 +85,6 @@ NachOS_3.4/
 │   └── machine/       # 硬件模拟层（中断、定时器、磁盘）             
 └── README.md
 ```
-
-## 🤝 贡献
-
-欢迎提交 Issue 和 Pull Request。目前已知待优化点：
-- 支持多级目录路径解析（如 `a/b/c.txt`）
-- 增加写时复制（Copy-on-Write）的 `fork` 实现
-- 实现内存映射文件（mmap）
 
 ## 📜 参考
 
