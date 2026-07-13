@@ -1,6 +1,5 @@
-```markdown
 # NachOS_3.4
-```
+
 [![Language](https://img.shields.io/badge/language-C%2B%2B-red)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/platform-NachOS-brightgreen)](https://github.com/ucb-bar/chipyard)
 
@@ -85,15 +84,6 @@ NachOS_3.4/
 │   └── machine/       # 硬件模拟层（中断、定时器、磁盘）             
 └── README.md
 ```
-
-## 📝 学习要点
-
-通过本项目可以深入理解以下操作系统概念：
-
-- 进程与线程的区别、线程控制块的组织
-- 中断屏蔽与忙等待的权衡
-- 文件系统的多级索引结构
-- 系统调用从用户态到内核态的全路径
 
 ## 🤝 贡献
 
